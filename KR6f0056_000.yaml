@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6f0056/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 挾注勝鬘經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2763.xml
+    old_id: T85n2763
+hash: sha256:d298bb586d4109bb65488a779f0f24abc7d0a39fae8d7a8792765baf282554d6
